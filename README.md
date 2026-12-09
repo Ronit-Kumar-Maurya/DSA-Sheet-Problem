@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0162-find-peak-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0238-product-of-array-except-self](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0240-search-a-2d-matrix-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0287-find-the-duplicate-number) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0151-reverse-words-in-a-string) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0287-find-the-duplicate-number) |
 | [0443-string-compression](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0443-string-compression) |
@@ -191,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0162-find-peak-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0240-search-a-2d-matrix-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0287-find-the-duplicate-number) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
