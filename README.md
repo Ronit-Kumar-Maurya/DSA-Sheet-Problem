@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0146-lru-cache) |
+| [0202-happy-number](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0202-happy-number) |
 | [0208-implement-trie-prefix-tree](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0347-top-k-frequent-elements) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0050-powx-n) |
+| [0202-happy-number](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0202-happy-number) |
 | [2965-find-missing-and-repeated-values](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/2965-find-missing-and-repeated-values) |
 ## Matrix
 |  |
@@ -122,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0287-find-the-duplicate-number) |
 | [0443-string-compression](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0443-string-compression) |
@@ -301,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/Ronit-Kumar-Maurya/DSA-Sheet-Problem/tree/master/0287-find-the-duplicate-number) |
 ## Simulation
 |  |
