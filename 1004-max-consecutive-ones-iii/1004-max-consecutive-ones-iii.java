@@ -4,8 +4,6 @@ class Solution {
         int n = nums.length;
         int res = Integer.MIN_VALUE;
         int f[] = new int[2];
-            f[0]=0;
-            f[1]=0;
         for(int high=0; high<n; high++){
             f[nums[high]]++;
             int len = high-low+1;
