@@ -17,9 +17,9 @@ class Solution {
         for(int i=0; i<t.length(); i++){
             f2[t.charAt(i)]++;
         }
-        if (t.length() == 0||s.length()<t.length()) {
-            return "";
-        }
+        // if (t.length() == 0||s.length()<t.length()) {
+        //     return "";
+        // }
         for(int high=0; high<n; high++){
             f[s.charAt(high)]++;
             while(correct(f2,f)){
