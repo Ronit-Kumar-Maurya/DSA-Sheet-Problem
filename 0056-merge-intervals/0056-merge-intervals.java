@@ -1,23 +1,25 @@
 class Solution {
     public int[][] merge(int[][] intervals) {
         Arrays.sort(intervals, (a,b)->a[0]-b[0]);
-        int[][] ans = new int[intervals.length][2];
+        int start1 = intervals[0][0];
+        int end1 = intervals[0][1];
         int idx=0;
-        for(int i=0; i<intervals.length; i++){
-            if(idx==0 || intervals[i][0]>ans[idx-1][1]){
-                ans[idx][0]=intervals[i][0];
-                ans[idx][1]=intervals[i][1];
-                idx++;
-            }else{
-                ans[idx-1][1]=Math.max(ans[idx-1][1],intervals[i][1]);
+        int[][] res = new int[intervals.length][2];
+        for(int i=1; i<intervals.length; i++){
+            int start2 = intervals[i][0];
+            int end2 = intervals[i][1];
+            if(end1>=start2){
+                start1 = start1;
+                end1=Math.max(end1, end2);
+                continue;
             }
+            res[idx] = new int[]{start1, end1};
+            idx++;
+            start1 = start2;
+            end1 = end2;
         }
-
-        int[][] result = new int[idx][2];
-        for(int i=0; i<idx; i++){
-            result[i][0] = ans[i][0];
-            result[i][1] = ans[i][1];
-        }
-        return result;
+        res[idx] = new int[]{start1 , end1};
+        idx++;
+        return Arrays.copyOf(res, idx);
     }
 }
