@@ -1,4 +1,18 @@
 class Solution {
+    public String reverse(String res){
+        Stack<Character> st = new Stack<>();
+        StringBuilder newRes = new StringBuilder();
+        int n= res.length();
+        for(int i=0; i<n; i++){
+            st.push(res.charAt(i));
+        }
+        while(!st.isEmpty()){
+            newRes.append(st.peek());
+            st.pop();
+        }
+        return newRes.toString();
+    }
+
     public String removeDuplicates(String s) {
         StringBuilder res = new StringBuilder();
         Stack<Character> st = new Stack<>();
@@ -19,6 +33,6 @@ class Solution {
             res.append(st.peek());
             st.pop();
         }
-        return res.reverse().toString();
+        return reverse(res.toString());
     }
 }
