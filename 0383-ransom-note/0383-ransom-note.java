@@ -1,7 +1,6 @@
 class Solution {
     public boolean canConstruct(String ransomNote, String magazine) {
         HashMap<Character, Integer> map = new HashMap<>();
-
         // Count magazine characters
         for(int i = 0; i < magazine.length(); i++) {
             char ch = magazine.charAt(i);
