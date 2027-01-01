@@ -4,21 +4,25 @@ class Solution {
         int start = 0;
         int end=n-1;
         while(start<=end){
-            int mid= start + (end-start)/2;
-            if(nums[mid]==target){
-                return mid;
-            }
-            if(nums[start]<=nums[mid]){
-                if(nums[start]<=target && target<nums[mid]){
-                    end=mid-1;
-                }else{
-                    start=mid+1;
+            int mid = (start+end)/2;
+            if(nums[mid] == target) return mid;
+            if(nums[mid]>nums[n-1]){
+                if(nums[mid]<target)start=mid+1;
+                else{
+                    if(nums[0]>target){
+                        start=mid+1;
+                    }else{
+                        end=mid-1;
+                    }
                 }
             }else{
-                if(nums[mid]<target && target<=nums[end]){
-                    start=mid+1;
-                }else{
-                    end=mid-1;
+                if(nums[mid]>target)end=mid-1;
+                else{
+                    if(nums[n-1]<target){
+                        end=mid-1;
+                    }else{
+                        start=mid+1;
+                    }
                 }
             }
         }
